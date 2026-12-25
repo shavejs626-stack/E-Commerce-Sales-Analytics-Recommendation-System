@@ -1,0 +1,15 @@
+{
+  "random_seed": 42,
+  "test_days": 60,
+  "valid_days": 60,
+  "top_k": 10,
+  "max_eval_users": 2000,
+  "neighbors": 50,
+  "gross_margin": 0.3,
+  "lifespan_years": 3,
+  "hybrid_weights": [
+    0.4,
+    0.4,
+    0.2
+  ]
+}

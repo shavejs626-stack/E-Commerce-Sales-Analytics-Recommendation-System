@@ -1,0 +1,7 @@
+Step,Rows left
+Raw data,1067371
+Removed missing date/quantity/price/description,1062989
+Removed exact duplicates,1028761
+Removed cancelled invoices,1009657
+Removed zero/negative quantity or price,1007913
+"Removed non-product codes (postage, fees etc.)",1003340
