@@ -6,7 +6,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from src import analytics as an
+import src.analytics as an
 from src.preprocessing import clean_data, read_file
 from src.recommendation import METHODS, Recommender
 from src.utils import ROOT, load_config, to_csv_bytes, to_excel_bytes, to_pdf_bytes
